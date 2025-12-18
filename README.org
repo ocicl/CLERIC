@@ -1,0 +1,9 @@
+* cleric
+
+Common Lisp Erlang Interface - implementation of the Erlang distribution protocol.
+
+|---------+-----------------------------------------------------|
+| source  | git:https://github.com/flambard/CLERIC.git          |
+| commit  | 12bc9a3                                             |
+| systems | cleric                                              |
+|---------+-----------------------------------------------------|

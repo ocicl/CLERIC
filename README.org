@@ -7,4 +7,4 @@ Common Lisp Erlang Interface - implementation of the Erlang distribution protoco
 | commit  | 12bc9a3                                             |
 | systems | cleric                                              |
 |---------+-----------------------------------------------------|
- 
+  
